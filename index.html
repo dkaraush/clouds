@@ -1,0 +1,52 @@
+<html>
+<head>
+<title>clouds</title>
+<style>
+html, head, body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  color: white;
+}
+canvas {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+#fps-counter {
+  position: absolute;
+  top: 0; left: 0;
+  color: black;
+  font-family: monospace;
+  margin: 8px;
+}
+#tools {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+}
+#tools > .dg {
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<canvas></canvas>
+<div id="fps-counter">
+  FPS: <span id="fps">...</span><br>
+  <span id="resolution">...</span>
+  <br><br>
+  <i style="opacity: 0.4">
+    Click to rotate camera<br>
+    WASD to fly<br>
+    Shift to fly faster
+  </i>
+</div>
+<div id="tools"></div>
+<script src="./gl-matrix-min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dat-gui/0.7.9/dat.gui.min.js"></script>
+<script src="https://mrdoob.github.io/stats.js/build/stats.min.js"></script>
+<script src="./main.js"></script>
+</body>
+</html>
